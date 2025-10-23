@@ -12,9 +12,9 @@ import com.example.retrofit.presentation.adapter.UserAdapter
 import com.example.retrofit.presentation.viewmodel.MainViewModel
 import dagger.hilt.android.AndroidEntryPoint
 
-//Pengerjaan terakhir : 30/07/2025 18:30
-//NIM                 : 10122334
-//NAMA                : Berry Abdul Ghany
+//Pengerjaan terakhir : 22/10/2025 11:30
+//NIM                 : 10122343
+//NAMA                : Indra Permana
 //KELAS               : PA-4
 
 @AndroidEntryPoint
